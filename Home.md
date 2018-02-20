@@ -8,6 +8,7 @@ Add:
 - [x] Go through -> along
 - [ ] Replication/union -> broadcast/merge
 - [ ] Add deterministic to contributions?
+- [ ] will focus -> focus
 - [ ] Discuss the advantages of the model in conclusion section, e.g. it is very cool to live in deterministic world and do not deal with state. It can imply the speed of development.
 ---
 
