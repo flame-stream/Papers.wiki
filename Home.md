@@ -4,7 +4,7 @@ Add:
 - [ ] Важная вещь: Comp layout влияет на перформанс
 - [ ] Lemma
 - [ ] Why ordering is in line with
-
+- [ ] Mean and quantiles as in Dynamo's paper
 ---
 
 - [ ] computation/al - overuse
