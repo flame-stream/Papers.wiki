@@ -14,7 +14,7 @@ Add:
 - [ ] Common drawbacks discussion
 - [x] Invalidation -> tombstones
 - [x] Extend experiments
-- [ ] Maiximizing determinizm paper
+- [x] Maiximizing determinizm paper
 
 Fix:
 
