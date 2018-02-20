@@ -10,7 +10,7 @@ Add:
 ---
 
 - [ ] computation/al - overuse
-- [ ] Determinism feature to abstract
+- [x] Determinism feature to abstract
 - [ ] Common drawbacks discussion
 - [ ] Invalidation -> tombstones
 - [x] Extend experiments
