@@ -12,7 +12,7 @@ Add:
 - [x] computation/al - overuse
 - [x] Determinism feature to abstract
 - [ ] Common drawbacks discussion
-- [ ] Invalidation -> tombstones
+- [x] Invalidation -> tombstones
 - [x] Extend experiments
 - [ ] Maiximizing determinizm paper
 
