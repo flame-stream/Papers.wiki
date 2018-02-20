@@ -7,6 +7,7 @@ Add:
 - [x] Mean and std as in Dynamo's paper
 - [x] Go through -> along
 - [ ] Replication/union -> broadcast/merge
+- [ ] Add deterministic to contributions?
 - [ ] Discuss the advantages of the model in conclusion section, e.g. it is very cool to live in deterministic world and do not deal with state. It can imply the speed of development.
 ---
 
