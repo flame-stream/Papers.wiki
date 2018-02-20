@@ -5,7 +5,7 @@ Add:
 - [x] Lemma
 - [x] Why ordering is in line with - it is obvious
 - [x] Mean and std as in Dynamo's paper
-- [ ] Go through -> along
+- [x] Go through -> along
 - [ ] Replication/union -> broadcast/merge
 ---
 
