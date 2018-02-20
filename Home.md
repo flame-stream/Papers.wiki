@@ -1,7 +1,11 @@
 Add:
 
 - [ ] MORE Discussion for figures
-- [ ] Важная вещь: Comp layout влияет на перформанс 
+- [ ] Важная вещь: Comp layout влияет на перформанс
+- [ ] Lemma
+- [ ] Why ordering is in line with
+
+---
 
 - [ ] computation/al - overuse
 - [ ] Determinism feature to abstract
