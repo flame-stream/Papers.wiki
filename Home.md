@@ -18,7 +18,7 @@ Add:
 
 Fix:
 
-- [ ] collisions -> management of OO items
+- [x] collisions -> management of OO items
 - [x] figure -> Figure, remove the
 - [x] Add cycle to ordering model figure
 - [x] Pseudo-code for grouping
