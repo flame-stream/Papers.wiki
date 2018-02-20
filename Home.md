@@ -9,7 +9,7 @@ Add:
 - [ ] Replication/union -> broadcast/merge
 ---
 
-- [ ] computation/al - overuse
+- [x] computation/al - overuse
 - [x] Determinism feature to abstract
 - [ ] Common drawbacks discussion
 - [ ] Invalidation -> tombstones
