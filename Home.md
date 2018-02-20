@@ -6,6 +6,7 @@ Add:
 - [x] Why ordering is in line with - it is obvious
 - [x] Mean and std as in Dynamo's paper
 - [x] Go through -> along
+- [ ] Meta-data -> meta-information
 - [ ] Replication/union -> broadcast/merge
 - [ ] Add deterministic to contributions?
 - [ ] will focus -> focus
