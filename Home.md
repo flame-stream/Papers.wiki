@@ -1,7 +1,7 @@
 Add:
 
 - [x] MORE Discussion for figures
-- [ ] Важная вещь: Comp layout влияет на перформанс
+- [x] Важная вещь: Comp layout влияет на перформанс
 - [x] Lemma
 - [x] Why ordering is in line with - it is obvious
 - [ ] Mean and std as in Dynamo's paper
