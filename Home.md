@@ -6,6 +6,7 @@ Add:
 - [x] Why ordering is in line with - it is obvious
 - [ ] Mean and std as in Dynamo's paper
 - [ ] Go through -> along
+- [ ] Replication/union -> broadcast/merge
 ---
 
 - [ ] computation/al - overuse
