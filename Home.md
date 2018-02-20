@@ -1,22 +1,22 @@
-#### Paper
-
 Add:
 
-- Determinism feature to abstract
-- Common drawbacks discussion
-- MORE Discussion for figures
-- Invalidation -> tombstones
-- Extend experiments
-- Maiximizing determinizm paper
-- Важная вещь: Comp layout влияет на перформанс
+- [ ] MORE Discussion for figures
+- [ ] Важная вещь: Comp layout влияет на перформанс 
+
+- [ ] computation/al - overuse
+- [ ] Determinism feature to abstract
+- [ ] Common drawbacks discussion
+- [ ] Invalidation -> tombstones
+- [x] Extend experiments
+- [ ] Maiximizing determinizm paper
 
 Fix:
 
-- Computation -> Computational
-- figure -> Figure, remove the
-- Add cycle to ordering model figure
-- Pseudo-code for grouping
-- remove dots from lists
-- borrow -> inspired
-- collisions -> management of OO items
+- [ ] collisions -> management of OO items
+- [x] figure -> Figure, remove the
+- [x] Add cycle to ordering model figure
+- [x] Pseudo-code for grouping
+- [x] remove dots from lists
+- [x] borrow -> inspired
+
 
