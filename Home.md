@@ -7,6 +7,7 @@ Add:
 - [x] Mean and std as in Dynamo's paper
 - [x] Go through -> along
 - [ ] Все термины италиком
+- [ ] Fault tolerance -> Guarantees + Independent keys
 - [ ] Negative margin for comparison pic
 - [ ] Add more discussion on result plot
 - [ ] MapReduce-like sounds strange
