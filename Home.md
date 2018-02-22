@@ -11,8 +11,8 @@ Add:
 - [ ] Negative margin for comparison pic
 - [ ] Add more discussion on result plot
 - [ ] MapReduce-like sounds strange
-- [ ] Meta-data -> meta-information
-- [ ] Replication/union -> broadcast/merge
+- [x] Meta-data -> meta-information
+- [x] Replication/union -> broadcast/merge
 - [x] Add deterministic to contributions?
 - [x] will focus -> focus
 - [x] Discuss the advantages of the model in conclusion section, e.g. it is very cool to live in deterministic world and do not deal with state. It can imply the speed of development.
