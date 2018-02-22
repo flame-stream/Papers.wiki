@@ -1,16 +1,16 @@
 Add:
 
+- [ ] Все термины италиком
+- [ ] Add more discussion on result plot
+- [ ] MapReduce-like sounds strange
 - [x] MORE Discussion for figures
 - [x] Важная вещь: Comp layout влияет на перформанс
 - [x] Lemma
 - [x] Why ordering is in line with - it is obvious
 - [x] Mean and std as in Dynamo's paper
 - [x] Go through -> along
-- [ ] Все термины италиком
 - [x] Fault tolerance -> Guarantees + Independent keys
 - [x] Negative margin for comparison pic
-- [ ] Add more discussion on result plot
-- [ ] MapReduce-like sounds strange
 - [x] Meta-data -> meta-information
 - [x] Replication/union -> broadcast/merge
 - [x] Add deterministic to contributions?
