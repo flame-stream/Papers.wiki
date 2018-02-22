@@ -1,5 +1,6 @@
 Add:
 
+- [ ] Abstract
 - [ ] Все термины италиком
 - [ ] Add more discussion on result plot
 - [ ] MapReduce-like sounds strange
