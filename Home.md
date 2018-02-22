@@ -4,6 +4,7 @@ Add:
 - [ ] Все термины италиком
 - [ ] Add more discussion on result plot
 - [ ] MapReduce-like sounds strange
+- [ ] Make circle smaller
 - [x] MORE Discussion for figures
 - [x] Важная вещь: Comp layout влияет на перформанс
 - [x] Lemma
